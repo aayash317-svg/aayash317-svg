@@ -66,16 +66,6 @@ Building production-grade Retrieval-Augmented Generation (RAG) systems, real-tim
 
 ---
 
-### 🎓 [Smart Absentee Leave Monitoring & Reporting System](https://github.com/aayash317-svg/Smart-Absentee-Leave-Monitoring-and-Reporting-System)
-> A full-stack college ERP automating student attendance management, role-based leave approvals, and multi-channel reporting.
-
-- **Role & Scope**: **Project Lead & Technical Contributor** — Coordinated team tasks, GitHub branch integration, system design, and documentation.
-- **Granular RBAC**: 5 distinct roles (Student, Coordinator, HOD, Dean, Admin) with JWT authentication and brute-force lockout protection.
-- **Automated Workflows**: Tiered attendance warning engine, automated ReportLab PDF & openpyxl Excel exports, and Twilio SMS / email alerts.
-- **Architecture**: Async FastAPI backend connected to MongoDB with 32 responsive frontend screens and 16 unit tests.
-- **Tech**: `Python` · `FastAPI` · `MongoDB` · `Vanilla JS` · `Docker` · `Twilio` · `ReportLab`
-
----
 
 ### 💼 [WorkNow — Student Gig Marketplace](https://github.com/aayash317-svg/work-now-new-repository) *(Active Prototype)*
 > A marketplace concept connecting student freelancers with short-term local gigs and employers.
